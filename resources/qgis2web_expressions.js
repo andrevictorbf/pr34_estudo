@@ -763,3 +763,147 @@ function fnc__specialcol_(values, context) {
 function fnc_project_color(values, context) {
     return false;
 };
+
+
+
+function exp_POIsOverpass_1rule0_eval_expression(context) {
+    // categoria = 'shopping'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'shopping');
+    } else {
+        return (feature.get('categoria')  == 'shopping');
+    }
+}
+
+
+function exp_POIsOverpass_1rule1_eval_expression(context) {
+    // categoria = 'franquia' OR is_franq = 1
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return ((feature.get('categoria')  == 'franquia') || (feature.get('is_franq')  == 1));
+    } else {
+        return ((feature.get('categoria')  == 'franquia') || (feature.get('is_franq')  == 1));
+    }
+}
+
+
+function exp_POIsOverpass_1rule2_eval_expression(context) {
+    // categoria = 'farmacia'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'farmacia');
+    } else {
+        return (feature.get('categoria')  == 'farmacia');
+    }
+}
+
+
+function exp_POIsOverpass_1rule3_eval_expression(context) {
+    // categoria = 'hospital'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'hospital');
+    } else {
+        return (feature.get('categoria')  == 'hospital');
+    }
+}
+
+
+function exp_POIsOverpass_1rule4_eval_expression(context) {
+    // categoria = 'lavanderia'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'lavanderia');
+    } else {
+        return (feature.get('categoria')  == 'lavanderia');
+    }
+}
+
+
+function exp_POIsOverpass_1rule5_eval_expression(context) {
+    // categoria = 'barbearia'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'barbearia');
+    } else {
+        return (feature.get('categoria')  == 'barbearia');
+    }
+}
+
+
+function exp_POIsOverpass_1rule6_eval_expression(context) {
+    // categoria = 'escola'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'escola');
+    } else {
+        return (feature.get('categoria')  == 'escola');
+    }
+}
+
+
+function exp_POIsOverpass_1rule7_eval_expression(context) {
+    // categoria = 'supermercado'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'supermercado');
+    } else {
+        return (feature.get('categoria')  == 'supermercado');
+    }
+}
+
+
+function exp_POIsOverpass_1rule8_eval_expression(context) {
+    // categoria = 'posto_gasolina'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'posto_gasolina');
+    } else {
+        return (feature.get('categoria')  == 'posto_gasolina');
+    }
+}
+
+
+function exp_POIsOverpass_1rule9_eval_expression(context) {
+    // categoria  IN ('restaurante', 'lanchonete')
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return "'restaurante', 'lanchonete'".indexOf(feature.get('categoria') ) > -1 ;
+    } else {
+        return "'restaurante', 'lanchonete'".indexOf(feature.get('categoria') ) > -1 ;
+    }
+}
+
+
+function exp_POIsOverpass_1rule10_eval_expression(context) {
+    // categoria = 'banco'
+
+    var feature = context.feature;
+    
+    if (feature.properties) {
+        return (feature.get('categoria')  == 'banco');
+    } else {
+        return (feature.get('categoria')  == 'banco');
+    }
+}
