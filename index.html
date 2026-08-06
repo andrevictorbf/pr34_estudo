@@ -41,7 +41,7 @@
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
-        }).fitBounds([[-23.430502004354118,-51.98577920931757],[-23.35363092533237,-51.8958784310518]]);
+        }).fitBounds([[-23.417740709794618,-51.97134267309183],[-23.3769671154316,-51.88944758680298]]);
         var hash = new L.Hash(map);
         map.attributionControl.setPrefix('<a href="https://github.com/tomchadwin/qgis2web" target="_blank">qgis2web</a> &middot; <a href="https://leafletjs.com" title="A JS library for interactive maps">Leaflet</a> &middot; <a href="https://qgis.org">QGIS</a>');
         var autolinker = new Autolinker({truncate: {length: 30, location: 'smart'}});
@@ -126,108 +126,82 @@
         function pop_PopulaoTotal_1(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
-                        <th scope="row">CD_SETOR</th>\
-                        <td>' + (feature.properties['CD_SETOR'] !== null ? autolinker.link(String(feature.properties['CD_SETOR']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['CD_SETOR'] !== null ? autolinker.link(String(feature.properties['CD_SETOR']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">SITUACAO</th>\
-                        <td>' + (feature.properties['SITUACAO'] !== null ? autolinker.link(String(feature.properties['SITUACAO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['SITUACAO'] !== null ? autolinker.link(String(feature.properties['SITUACAO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">AREA_KM2</th>\
-                        <td>' + (feature.properties['AREA_KM2'] !== null ? autolinker.link(String(feature.properties['AREA_KM2']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['AREA_KM2'] !== null ? autolinker.link(String(feature.properties['AREA_KM2']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">CD_REGIAO</th>\
-                        <td>' + (feature.properties['CD_REGIAO'] !== null ? autolinker.link(String(feature.properties['CD_REGIAO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['CD_REGIAO'] !== null ? autolinker.link(String(feature.properties['CD_REGIAO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_REGIAO</th>\
-                        <td>' + (feature.properties['NM_REGIAO'] !== null ? autolinker.link(String(feature.properties['NM_REGIAO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_REGIAO'] !== null ? autolinker.link(String(feature.properties['NM_REGIAO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_UF</th>\
-                        <td>' + (feature.properties['NM_UF'] !== null ? autolinker.link(String(feature.properties['NM_UF']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_UF'] !== null ? autolinker.link(String(feature.properties['NM_UF']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_MUN</th>\
-                        <td>' + (feature.properties['NM_MUN'] !== null ? autolinker.link(String(feature.properties['NM_MUN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_MUN'] !== null ? autolinker.link(String(feature.properties['NM_MUN']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_DIST</th>\
-                        <td>' + (feature.properties['NM_DIST'] !== null ? autolinker.link(String(feature.properties['NM_DIST']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_DIST'] !== null ? autolinker.link(String(feature.properties['NM_DIST']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_SUBDIST</th>\
-                        <td>' + (feature.properties['NM_SUBDIST'] !== null ? autolinker.link(String(feature.properties['NM_SUBDIST']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_SUBDIST'] !== null ? autolinker.link(String(feature.properties['NM_SUBDIST']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_BAIRRO</th>\
-                        <td>' + (feature.properties['NM_BAIRRO'] !== null ? autolinker.link(String(feature.properties['NM_BAIRRO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_BAIRRO'] !== null ? autolinker.link(String(feature.properties['NM_BAIRRO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_NU</th>\
-                        <td>' + (feature.properties['NM_NU'] !== null ? autolinker.link(String(feature.properties['NM_NU']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_NU'] !== null ? autolinker.link(String(feature.properties['NM_NU']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_FCU</th>\
-                        <td>' + (feature.properties['NM_FCU'] !== null ? autolinker.link(String(feature.properties['NM_FCU']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_FCU'] !== null ? autolinker.link(String(feature.properties['NM_FCU']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">CD_AGLOM</th>\
-                        <td>' + (feature.properties['CD_AGLOM'] !== null ? autolinker.link(String(feature.properties['CD_AGLOM']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['CD_AGLOM'] !== null ? autolinker.link(String(feature.properties['CD_AGLOM']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_AGLOM</th>\
-                        <td>' + (feature.properties['NM_AGLOM'] !== null ? autolinker.link(String(feature.properties['NM_AGLOM']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_AGLOM'] !== null ? autolinker.link(String(feature.properties['NM_AGLOM']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_RGINT</th>\
-                        <td>' + (feature.properties['NM_RGINT'] !== null ? autolinker.link(String(feature.properties['NM_RGINT']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_RGINT'] !== null ? autolinker.link(String(feature.properties['NM_RGINT']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_RGI</th>\
-                        <td>' + (feature.properties['NM_RGI'] !== null ? autolinker.link(String(feature.properties['NM_RGI']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_RGI'] !== null ? autolinker.link(String(feature.properties['NM_RGI']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">NM_CONCURB</th>\
-                        <td>' + (feature.properties['NM_CONCURB'] !== null ? autolinker.link(String(feature.properties['NM_CONCURB']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['NM_CONCURB'] !== null ? autolinker.link(String(feature.properties['NM_CONCURB']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">POP_TOTAL</th>\
-                        <td>' + (feature.properties['POP_TOTAL'] !== null ? autolinker.link(String(feature.properties['POP_TOTAL']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['POP_TOTAL'] !== null ? autolinker.link(String(feature.properties['POP_TOTAL']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">POP_MASC</th>\
-                        <td>' + (feature.properties['POP_MASC'] !== null ? autolinker.link(String(feature.properties['POP_MASC']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['POP_MASC'] !== null ? autolinker.link(String(feature.properties['POP_MASC']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">POP_FEMI</th>\
-                        <td>' + (feature.properties['POP_FEMI'] !== null ? autolinker.link(String(feature.properties['POP_FEMI']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['POP_FEMI'] !== null ? autolinker.link(String(feature.properties['POP_FEMI']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">MORADOR_1</th>\
-                        <td>' + (feature.properties['MORADOR_1'] !== null ? autolinker.link(String(feature.properties['MORADOR_1']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['MORADOR_1'] !== null ? autolinker.link(String(feature.properties['MORADOR_1']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">MORADOR_2</th>\
-                        <td>' + (feature.properties['MORADOR_2'] !== null ? autolinker.link(String(feature.properties['MORADOR_2']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['MORADOR_2'] !== null ? autolinker.link(String(feature.properties['MORADOR_2']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">RENDA_RESP</th>\
-                        <td>' + (feature.properties['RENDA_RESP'] !== null ? autolinker.link(String(feature.properties['RENDA_RESP']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['RENDA_RESP'] !== null ? autolinker.link(String(feature.properties['RENDA_RESP']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">TOTAL_APTO</th>\
-                        <td>' + (feature.properties['TOTAL_APTO'] !== null ? autolinker.link(String(feature.properties['TOTAL_APTO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['TOTAL_APTO'] !== null ? autolinker.link(String(feature.properties['TOTAL_APTO']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">TOTAL_CASA</th>\
-                        <td>' + (feature.properties['TOTAL_CASA'] !== null ? autolinker.link(String(feature.properties['TOTAL_CASA']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['TOTAL_CASA'] !== null ? autolinker.link(String(feature.properties['TOTAL_CASA']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">TOTAL_DOMI</th>\
-                        <td>' + (feature.properties['TOTAL_DOMI'] !== null ? autolinker.link(String(feature.properties['TOTAL_DOMI']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['TOTAL_DOMI'] !== null ? autolinker.link(String(feature.properties['TOTAL_DOMI']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -238,7 +212,7 @@
         }
 
         function style_PopulaoTotal_1_0(feature) {
-            if (feature.properties['POP_TOTAL'] >= 0.000000 && feature.properties['POP_TOTAL'] <= 325.000000 ) {
+            if (feature.properties['POP_TOTAL'] >= 116.000000 && feature.properties['POP_TOTAL'] <= 343.000000 ) {
                 return {
                 pane: 'pane_PopulaoTotal_1',
                 opacity: 1,
@@ -253,7 +227,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['POP_TOTAL'] >= 325.000000 && feature.properties['POP_TOTAL'] <= 605.000000 ) {
+            if (feature.properties['POP_TOTAL'] >= 343.000000 && feature.properties['POP_TOTAL'] <= 496.000000 ) {
                 return {
                 pane: 'pane_PopulaoTotal_1',
                 opacity: 1,
@@ -268,7 +242,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['POP_TOTAL'] >= 605.000000 && feature.properties['POP_TOTAL'] <= 876.000000 ) {
+            if (feature.properties['POP_TOTAL'] >= 496.000000 && feature.properties['POP_TOTAL'] <= 661.000000 ) {
                 return {
                 pane: 'pane_PopulaoTotal_1',
                 opacity: 1,
@@ -283,7 +257,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['POP_TOTAL'] >= 876.000000 && feature.properties['POP_TOTAL'] <= 1159.000000 ) {
+            if (feature.properties['POP_TOTAL'] >= 661.000000 && feature.properties['POP_TOTAL'] <= 867.000000 ) {
                 return {
                 pane: 'pane_PopulaoTotal_1',
                 opacity: 1,
@@ -298,7 +272,7 @@
                 interactive: true,
             }
             }
-            if (feature.properties['POP_TOTAL'] >= 1159.000000 && feature.properties['POP_TOTAL'] <= 1799.000000 ) {
+            if (feature.properties['POP_TOTAL'] >= 867.000000 && feature.properties['POP_TOTAL'] <= 1262.000000 ) {
                 return {
                 pane: 'pane_PopulaoTotal_1',
                 opacity: 1,
@@ -331,52 +305,40 @@
         function pop_BUFFER2KM_2(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
-                        <th scope="row">endereco</th>\
-                        <td>' + (feature.properties['endereco'] !== null ? autolinker.link(String(feature.properties['endereco']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['endereco'] !== null ? autolinker.link(String(feature.properties['endereco']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">bairro</th>\
-                        <td>' + (feature.properties['bairro'] !== null ? autolinker.link(String(feature.properties['bairro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['bairro'] !== null ? autolinker.link(String(feature.properties['bairro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">raio_m</th>\
-                        <td>' + (feature.properties['raio_m'] !== null ? autolinker.link(String(feature.properties['raio_m']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['raio_m'] !== null ? autolinker.link(String(feature.properties['raio_m']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">POP_TOTAL_sum</th>\
-                        <td>' + (feature.properties['POP_TOTAL_sum'] !== null ? autolinker.link(String(feature.properties['POP_TOTAL_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['POP_TOTAL_sum'] !== null ? autolinker.link(String(feature.properties['POP_TOTAL_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">POP_MASC_sum</th>\
-                        <td>' + (feature.properties['POP_MASC_sum'] !== null ? autolinker.link(String(feature.properties['POP_MASC_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['POP_MASC_sum'] !== null ? autolinker.link(String(feature.properties['POP_MASC_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">POP_FEMI_sum</th>\
-                        <td>' + (feature.properties['POP_FEMI_sum'] !== null ? autolinker.link(String(feature.properties['POP_FEMI_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['POP_FEMI_sum'] !== null ? autolinker.link(String(feature.properties['POP_FEMI_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">MORADOR_1_sum</th>\
-                        <td>' + (feature.properties['MORADOR_1_sum'] !== null ? autolinker.link(String(feature.properties['MORADOR_1_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['MORADOR_1_sum'] !== null ? autolinker.link(String(feature.properties['MORADOR_1_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">MORADOR_2_sum</th>\
-                        <td>' + (feature.properties['MORADOR_2_sum'] !== null ? autolinker.link(String(feature.properties['MORADOR_2_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['MORADOR_2_sum'] !== null ? autolinker.link(String(feature.properties['MORADOR_2_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">TOTAL_APTO_sum</th>\
-                        <td>' + (feature.properties['TOTAL_APTO_sum'] !== null ? autolinker.link(String(feature.properties['TOTAL_APTO_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['TOTAL_APTO_sum'] !== null ? autolinker.link(String(feature.properties['TOTAL_APTO_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">TOTAL_CASA_sum</th>\
-                        <td>' + (feature.properties['TOTAL_CASA_sum'] !== null ? autolinker.link(String(feature.properties['TOTAL_CASA_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['TOTAL_CASA_sum'] !== null ? autolinker.link(String(feature.properties['TOTAL_CASA_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">TOTAL_DOMI_sum</th>\
-                        <td>' + (feature.properties['TOTAL_DOMI_sum'] !== null ? autolinker.link(String(feature.properties['TOTAL_DOMI_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['TOTAL_DOMI_sum'] !== null ? autolinker.link(String(feature.properties['TOTAL_DOMI_sum']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">RENDA_RESP_mean</th>\
-                        <td>' + (feature.properties['RENDA_RESP_mean'] !== null ? autolinker.link(String(feature.properties['RENDA_RESP_mean']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['RENDA_RESP_mean'] !== null ? autolinker.link(String(feature.properties['RENDA_RESP_mean']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -394,10 +356,10 @@
                 dashArray: '',
                 lineCap: 'butt',
                 lineJoin: 'miter',
-                weight: 1.0, 
+                weight: 4.0, 
                 fill: true,
                 fillOpacity: 1,
-                fillColor: 'rgba(213,180,60,0.0)',
+                fillColor: 'rgba(227,26,28,0.0)',
                 interactive: true,
             }
         }
@@ -418,16 +380,13 @@
         function pop_PONTO_GEOCODIFICADO_3(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
-                        <th scope="row">endereco</th>\
-                        <td>' + (feature.properties['endereco'] !== null ? autolinker.link(String(feature.properties['endereco']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['endereco'] !== null ? autolinker.link(String(feature.properties['endereco']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">bairro</th>\
-                        <td>' + (feature.properties['bairro'] !== null ? autolinker.link(String(feature.properties['bairro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['bairro'] !== null ? autolinker.link(String(feature.properties['bairro']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                     <tr>\
-                        <th scope="row">raio_m</th>\
-                        <td>' + (feature.properties['raio_m'] !== null ? autolinker.link(String(feature.properties['raio_m']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
+                        <td colspan="2">' + (feature.properties['raio_m'] !== null ? autolinker.link(String(feature.properties['raio_m']).replace(/'/g, '\'').toLocaleString()) : '') + '</td>\
                     </tr>\
                 </table>';
             var content = removeEmptyRowsFromPopupContent(popupContent, feature);
@@ -473,7 +432,7 @@
             {label: '<img src="legend/PONTO_GEOCODIFICADO_3.png" /> PONTO_GEOCODIFICADO', layer: layer_PONTO_GEOCODIFICADO_3},
             {label: '<img src="legend/BUFFER2KM_2.png" /> BUFFER - 2KM', layer: layer_BUFFER2KM_2},
         {label: '<b>Dados Censitários</b>', collapsed: true, selectAllCheckbox: true, children: [
-            {label: 'População Total<br /><table><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_03250.png" /></td><td>0 - 325</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_3256051.png" /></td><td>325 - 605</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_6058762.png" /></td><td>605 - 876</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_87611593.png" /></td><td>876 - 1159</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_115917994.png" /></td><td>1159 - 1799</td></tr></table>', layer: layer_PopulaoTotal_1},]},
+            {label: 'População Total<br /><table><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_1163430.png" /></td><td>116 - 343</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_3434961.png" /></td><td>343 - 496</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_4966612.png" /></td><td>496 - 661</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_6618673.png" /></td><td>661 - 867</td></tr><tr><td style="text-align: center;"><img src="legend/PopulaoTotal_1_86712624.png" /></td><td>867 - 1262</td></tr></table>', layer: layer_PopulaoTotal_1},]},
             {label: "Google Maps", layer: layer_GoogleMaps_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
